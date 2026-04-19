@@ -1,0 +1,2 @@
+-- Intentionally empty for now.
+-- Phase 2 seeds canonical seed types via forward-only migrations.

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f8e8" />
+      <stop offset="50%" stop-color="#e9f0d4" />
+      <stop offset="100%" stop-color="#d7e4c8" />
+    </linearGradient>
+    <linearGradient id="leafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ca56d" />
+      <stop offset="100%" stop-color="#4b7252" />
+    </linearGradient>
+    <linearGradient id="leafB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#96b37c" />
+      <stop offset="100%" stop-color="#668761" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="136" fill="url(#bg)" />
+  <circle cx="256" cy="124" r="48" fill="#f0bb72" />
+  <path d="M256 404C262 316 310 234 392 160C384 273 336 356 256 404Z" fill="url(#leafA)" />
+  <path d="M256 404C250 306 205 225 120 156C129 270 176 352 256 404Z" fill="url(#leafB)" />
+  <path d="M256 392V126" fill="none" stroke="#3f6146" stroke-linecap="round" stroke-width="30" />
+</svg>
